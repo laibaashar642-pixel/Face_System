@@ -1,6 +1,4 @@
-Bilkul yr — **professional README**, concise, clean, aur sirf important places par symbols use karte hain. Tumhare project ke liye ye ready-to-paste `README.md` hai:
 
-````markdown
 # Face Attendance System
 
 A smart **Face Recognition-Based Attendance System** built using Python, YOLO, DeepFace, OpenCV, and SQLite.
